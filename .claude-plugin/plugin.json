@@ -1,0 +1,7 @@
+{
+  "name": "swarm-ops",
+  "description": "peer-watchdog + auto-rebase + telemetry — operational reliability layer for choir swarms. Bundles signal-aged-out fix (#920), merge watchdog (#921), auto-rebase (#922), and merge-executor telemetry (#924).",
+  "version": "0.1.0",
+  "keywords": ["choir", "swarm", "ops", "watchdog", "telemetry", "auto-rebase"],
+  "dependencies": ["choir-cc-plugin"]
+}
